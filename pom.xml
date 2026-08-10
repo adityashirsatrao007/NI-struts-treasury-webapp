@@ -11,7 +11,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>
-    <struts2.version>6.3.0.2</struts2.version>
+    <struts2.version>6.8.0</struts2.version>
   </properties>
 
   <dependencies>
