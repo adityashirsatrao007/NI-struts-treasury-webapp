@@ -28,3 +28,6 @@ venv/
 # Database
 testdb.*
 *.db
+
+# build artifacts
+*.zip
